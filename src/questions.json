@@ -1,0 +1,2722 @@
+[
+  {
+    "id": 1,
+    "question": "A Service Catalog may include which of the following components?",
+    "options": [
+      "Order Guides, Exchange Rates, Calendars",
+      "Order Guides, Catalog Items, and Interceptors",
+      "Catalog Items, Asset Contracts, Task Surveys",
+      "Record Producers, Order Guides, and Catalog Items"
+    ],
+    "answer": 3,
+    "explanation": "The Service Catalog in ServiceNow is made up of components such as Catalog Items, Record Producers, and Order Guides. Catalog Items allow users to request services or products, Record Producers create task-based records from the catalog, and Order Guides help users order multiple related items together. The other options contain components that are not standard Service Catalog components.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 2,
+    "question": "Which one of the following statements applies to a set of fields when they are coalesced during an import?",
+    "options": [
+      "If a match is found using the coalesce fields, the existing record is updated with the information being imported",
+      "If a match is not found using the coalesce fields, the system does not create a Transform Map",
+      "If a match is found using the coalesce fields, the system creates a new record",
+      "If a match is not found using the coalesce fields, the existing record is updated with the information being imported"
+    ],
+    "answer": 0,
+    "explanation": "Coalesce fields are used during data import to determine whether a record already exists in the target table. If a matching record is found based on the coalesce field values, the existing record is updated. If no match is found, a new record is inserted.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 3,
+    "question": "As it relates to ServiceNow reporting, which of the following statements describes what a metric can do?",
+    "options": [
+      "A metric is a report gauge used on homepages to display real-time data",
+      "A metric is a time measurement used to report the effectiveness of workflows and SLAs",
+      "A metric is used to measure and evaluate the effectiveness of IT service management processes",
+      "A metric is a comparative measurement used to report the effectiveness of flows and SLAs"
+    ],
+    "answer": 2,
+    "explanation": "Metrics in ServiceNow are measurements used to evaluate and monitor the effectiveness and performance of IT service management processes. They help organizations analyze trends, efficiency, and process improvement opportunities.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 4,
+    "question": "The display sequence is controlled in a Service Catalog Item using which of the following?",
+    "options": [
+      "The Default Value field in the Catalog Item form",
+      "The Sequence field in the Catalog Item form",
+      "The Order field in the Variable form",
+      "The Choice field in the Variable form"
+    ],
+    "answer": 2,
+    "explanation": "The display order of variables in a Service Catalog Item is controlled using the Order field on the Variable form. Lower order values appear before higher values.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 5,
+    "question": "Reports can be created from which different places in the platform? (Choose two.)",
+    "options": [
+      "List column heading",
+      "Metrics module",
+      "Statistics module",
+      "View / Run module"
+    ],
+    "answer": [0, 3],
+    "explanation": "Reports can be quickly created from a list column heading by right-clicking a field and selecting Create Report. Reports can also be created and accessed from the View / Run module in the Reports application.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 6,
+    "question": "Knowledge Base Search results can be sorted by which of the following? (Choose three.)",
+    "options": [
+      "Most recent update",
+      "Popularity",
+      "Relevancy",
+      "Manager assignment",
+      "Number of views"
+    ],
+    "answer": [0, 1, 2],
+    "explanation": "Knowledge search results in ServiceNow can be sorted by relevancy, popularity, and most recent update. These sorting options help users locate the most useful or current knowledge articles quickly.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 7,
+    "question": "What is the path an Administrator could take to view the fulfillment stage task list for an order placed by a user?",
+    "options": [
+      "RITM (Number)>REQ (Number)>PROCUREMENT (Number)",
+      "REQ (Number)>RITM (Number)>PROCUREMENT (Number)",
+      "REQ (Number)>RITM (Number)>TASK (Number)",
+      "FULFILLMENT (Number)>RITM (Number)>TASK (Number)"
+    ],
+    "answer": 2,
+    "explanation": "The normal Service Catalog fulfillment process starts with a Request (REQ), which contains Requested Items (RITM), and each RITM can contain fulfillment tasks. Therefore the correct navigation is REQ > RITM > TASK.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 8,
+    "question": "Which term refers to application menus and modules which you may want to access quickly and often?",
+    "options": [
+      "Breadcrumb",
+      "Favorite",
+      "Tag",
+      "Bookmark"
+    ],
+    "answer": 1,
+    "explanation": "Favorites in ServiceNow allow users to save frequently accessed applications, modules, and records for quick access from the Application Navigator.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 9,
+    "question": "What is generated from the Service Catalog once a user places an order for an item or service?",
+    "options": [
+      "A change request",
+      "An Order Guide",
+      "A request",
+      "An SLA"
+    ],
+    "answer": 2,
+    "explanation": "When a user submits an item through the Service Catalog, ServiceNow generates a Request (REQ). The request can contain one or more Requested Items (RITMs).",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 10,
+    "question": "From the User menu, which actions can a user select? (Choose three.)",
+    "options": [
+      "Send Notifications",
+      "Log Out ServiceNow",
+      "Elevate Roles",
+      "Impersonate Users",
+      "Order from Service Catalog",
+      "Approve Records"
+    ],
+    "answer": [1, 2, 3],
+    "explanation": "The User menu provides user-specific actions such as logging out, elevating roles for security_admin access, and impersonating other users if the logged-in user has sufficient permissions.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 11,
+    "question": "Buttons, form links, and context menu items are all examples of what type of functionality?",
+    "options": [
+      "Business Rule",
+      "UI Action",
+      "Client Script",
+      "UI Policy"
+    ],
+    "answer": 1,
+    "explanation": "UI Actions are used to create buttons, links, and context menu items in ServiceNow forms and lists. They can execute server-side or client-side scripts.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 12,
+    "question": "Which of the following is true of Service Catalog Items in relation to the Service Catalog?",
+    "options": [
+      "They run behind the scenes.",
+      "They are the building blocks.",
+      "They are optional.",
+      "They provide options."
+    ],
+    "answer": 1,
+    "explanation": "Catalog Items are considered the building blocks of the Service Catalog because they represent the actual services and products users can request.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 13,
+    "question": "Table Access Control rules are processed in the following order:",
+    "options": [
+      "any table name (wildcard), parent table name, table name",
+      "table name, parent table name, any table name (wildcard)",
+      "parent table name, table name, any table name (wildcard)",
+      "any table name (wildcard), table name, parent table name"
+    ],
+    "answer": 1,
+    "explanation": "ACL evaluation starts with the most specific table rule, then moves up to parent tables, and finally evaluates wildcard rules. This ensures precise security evaluation.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 14,
+    "question": "What is the platform name for the User table?",
+    "options": [
+      "u_users",
+      "sys_users",
+      "x_users",
+      "sys_user"
+    ],
+    "answer": 3,
+    "explanation": "The platform table name for users in ServiceNow is sys_user. It stores all user records and related information.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 15,
+    "question": "A REQ number in the Service Catalog represents:",
+    "options": [
+      "the order number.",
+      "the stage.",
+      "the task to complete.",
+      "the individual item in the order."
+    ],
+    "answer": 0,
+    "explanation": "REQ stands for Request and represents the overall order placed by a user in the Service Catalog.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 16,
+    "question": "Which would NOT appear in the History section of the Application Navigator?",
+    "options": [
+      "Records",
+      "UI Pages",
+      "Lists",
+      "Forms"
+    ],
+    "answer": 1,
+    "explanation": "The History section tracks recently accessed forms, lists, and records. UI Pages do not normally appear there.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 17,
+    "question": "Which one of the following statements is a recommendation from ServiceNow about Update Sets?",
+    "options": [
+      "Avoid using the Default Update set as an Update Set for moving customizations from instance to instance",
+      "Before moving customizations from instance to instance with Update Sets, ensure that both instances are different versions",
+      "Use the Baseline Update Set to store the contents of items after they are changed the first time",
+      "Once an Update Set is closed as Complete, change it back to In Progress until it is applied to another instance"
+    ],
+    "answer": 0,
+    "explanation": "ServiceNow best practice recommends never using the Default Update Set for migrating customizations. Instead, dedicated update sets should be created for organized change management.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 18,
+    "question": "For Administrators creating new Service Catalog items, what is a characteristic they should know about Service Catalog variables?",
+    "options": [
+      "Service Catalog variables can only be used in Record Producers",
+      "Service Catalog variables can only be used in Order Guides",
+      "Service Catalog variables cannot affect the order price",
+      "Service Catalog variables are global by default"
+    ],
+    "answer": 3,
+    "explanation": "Service Catalog variables are global by default and can be reused across catalog items unless specifically restricted.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 19,
+    "question": "Which of the following is used to initiate a flow?",
+    "options": [
+      "A Trigger",
+      "Core Action",
+      "A spoke",
+      "An Event"
+    ],
+    "answer": 0,
+    "explanation": "In Flow Designer, a trigger is used to start or initiate a flow when specified conditions occur, such as record creation or updates.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 20,
+    "question": "Which ServiceNow products can be used to discover and populate the CMDB? (Choose two.)",
+    "options": [
+      "Discovery",
+      "IntegrationHub ETL",
+      "Finder",
+      "CMDB Plug-in",
+      "CMDB Integration Dashboard"
+    ],
+    "answer": [0, 1],
+    "explanation": "Discovery automatically identifies devices and applications in the environment and populates the CMDB. IntegrationHub ETL can import external configuration data into the CMDB.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 21,
+    "question": "When using the Load Data and Transform Map process, what is the Mapping Assist used for?",
+    "options": [
+      "Mapping fields using the Import Log",
+      "Mapping fields using Transform History",
+      "Mapping fields using an SLA",
+      "Mapping fields using a Field Map"
+    ],
+    "answer": 3,
+    "explanation": "Mapping Assist helps administrators map fields between the import set table and the target table by creating Field Maps within a Transform Map.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 22,
+    "question": "Which one of the following statements describes the contents of the Configuration Management Database (CMDB)?",
+    "options": [
+      "The CMDB contains data about tangible and intangible business assets",
+      "The CMDB contains the Business Rules that direct the intangible, configurable assets used by a company",
+      "The CMDB archives all Service Management PaaS equipment metadata and usage statistics",
+      "The CMDB contains ITIL process data pertaining to configuration items"
+    ],
+    "answer": 0,
+    "explanation": "The CMDB stores information about Configuration Items (CIs), including both physical and logical assets, along with their relationships and dependencies.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 23,
+    "question": "In what order should filter elements be specified?",
+    "options": [
+      "Field, Operator, then Value",
+      "Field, Operator, then Condition",
+      "Operator, Condition, then Value",
+      "Value, Operator, then Field"
+    ],
+    "answer": 0,
+    "explanation": "ServiceNow filters are created using the sequence: Field -> Operator -> Value. Example: State is Active.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 24,
+    "question": "Which statement is true about business rules?",
+    "options": [
+      "A business rule must run before a database action occurs",
+      "A business rule can be a piece of Javascript",
+      "A business rule must not run before a database action occurs",
+      "A business rule monitors fields on a form"
+    ],
+    "answer": 1,
+    "explanation": "Business Rules are server-side scripts written in JavaScript that execute when records are queried, inserted, updated, or deleted.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 25,
+    "question": "Which of the following are a type of client scripts supported in ServiceNow? (Choose four.)",
+    "options": [
+      "onSubmit",
+      "onUpdate",
+      "onCellEdit",
+      "onLoad",
+      "onEdit",
+      "onChange",
+      "onSave"
+    ],
+    "answer": [0, 2, 3, 5],
+    "explanation": "The supported Client Script types are onLoad, onChange, onSubmit, and onCellEdit. These scripts run on the client side to control form behavior.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 26,
+    "question": "Which type of tables may be extended by other tables, but do not extend another table?",
+    "options": [
+      "Base Tables",
+      "Core Tables",
+      "Extended Tables",
+      "Custom Tables"
+    ],
+    "answer": 0,
+    "explanation": "Base tables are parent tables that can be extended by other tables but do not themselves extend another table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 27,
+    "question": "Which of the following statement describes the purpose of an Order Guide?",
+    "options": [
+      "Order Guides restrict the number of items in an order to only one item per request",
+      "Order Guide provide a list of guidelines for Administrators on how to set up item variables",
+      "Order Guide provide the ability to order multiple, related items as one request",
+      "Order Guides take the user directly to the checkout without prompting for information"
+    ],
+    "answer": 2,
+    "explanation": "Order Guides simplify ordering by allowing users to request multiple related catalog items together in a single request.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 28,
+    "question": "Which tool is used to have conversations with logged-in users in real-time?",
+    "options": [
+      "Connect Chat",
+      "Now Messenger",
+      "User Presence",
+      "Comments"
+    ],
+    "answer": 0,
+    "explanation": "Connect Chat is ServiceNow's real-time messaging and collaboration tool used for conversations between logged-in users.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 29,
+    "question": "Which of the following concepts are associated with the ServiceNow CMDB? (Choose four.)",
+    "options": [
+      "Service Processes",
+      "User Permissions",
+      "Tables and Fields",
+      "A Database",
+      "The Dependency View"
+    ],
+    "answer": [0, 2, 3, 4],
+    "explanation": "The CMDB uses tables, fields, dependency views, and service process relationships to organize and manage Configuration Item data.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 30,
+    "question": "Which of the following is used to initiate a flow?",
+    "options": [
+      "A Trigger",
+      "Core Action",
+      "A spoke",
+      "An Event"
+    ],
+    "answer": 0,
+    "explanation": "Flows begin execution through triggers such as record creation, updates, schedules, or application events.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 31,
+    "question": "What is a formatter?",
+    "options": [
+      "A formatter allows you to configure applications on your instance",
+      "A formatter is a form element used to display information that is not a field in the record",
+      "A formatter allows you to populate fields automatically",
+      "A formatter is a set of conditions applied to a table to help find and work with data"
+    ],
+    "answer": 1,
+    "explanation": "A formatter displays additional information on a form that is not directly stored as a field, such as activity streams or related information.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 32,
+    "question": "When searching using the App Navigator search field, what can be returned? (Choose four.)",
+    "options": [
+      "Names of Applications and Modules",
+      "Names of Modules",
+      "Names of Applications",
+      "Favorites",
+      "History Records",
+      "Titles of Dashboard Gauges"
+    ],
+    "answer": [0, 3, 4, 1],
+    "explanation": "The Application Navigator search can return matching applications, modules, favorites, and history records for quick navigation.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 33,
+    "question": "Which technique is used to get information from a series of referenced fields from different tables?",
+    "options": [
+      "Table-Walking",
+      "Sys_ID Pulling",
+      "Dot-Walking",
+      "Record-Hopping"
+    ],
+    "answer": 2,
+    "explanation": "Dot-walking allows access to fields on referenced records across related tables using dot notation.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 34,
+    "question": "What is a schema map?",
+    "options": [
+      "A schema map enables administrators to define records from specific tables as trouble sources for Configuration Items",
+      "A schema map graphically organizes the visual task boards for the CMDB",
+      "A schema map graphically displays the Configuration Items that support a business service",
+      "A schema map displays the details of tables and their relationships in a visual manner, allowing administrators to view and easily access different parts of the database schema"
+    ],
+    "answer": 3,
+    "explanation": "Schema Maps visually display database tables and their relationships, helping administrators understand table structures and dependencies.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 35,
+    "question": "Which one of the following statements best describes the purpose of an Update Set?",
+    "options": [
+      "An Update Set allows administrators to group a series of changes into a named set and then move this set as a unit to other systems",
+      "By default, an Update Set includes customizations, Business Rules, and homepages",
+      "An Update Set is a group of customizations that is moved from Production to Development",
+      "By default, the changes included in an Update Set are visible only in the instance to which they are applied"
+    ],
+    "answer": 0,
+    "explanation": "Update Sets are used to package and migrate configuration changes between ServiceNow instances such as development, test, and production.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 36,
+    "question": "Which of the following can be customized through the Basic Configuration UI16 module? (Choose three.)",
+    "options": [
+      "Banner Image",
+      "Record Number Format",
+      "Browser Tab Title",
+      "System Date Format",
+      "Form Header Size"
+    ],
+    "answer": [0, 2, 3],
+    "explanation": "Basic Configuration UI16 allows administrators to customize branding elements like the banner image, browser tab title, and date formats.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 37,
+    "question": "What is the function of user impersonation?",
+    "options": [
+      "Testing and visibility",
+      "Activate verbose logging",
+      "View custom perspectives",
+      "Unlock Application master list"
+    ],
+    "answer": 0,
+    "explanation": "User impersonation allows administrators to test the system from another user's perspective and troubleshoot access or visibility issues.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 38,
+    "question": "What information does the System Dictionary contain?",
+    "options": [
+      "The human-readable labels and language settings",
+      "The definition for each table and column",
+      "The information on how tables relate to each other",
+      "The language dictionary used for spell checking"
+    ],
+    "answer": 1,
+    "explanation": "The System Dictionary stores definitions and attributes for all tables and fields in the ServiceNow database.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 39,
+    "question": "When working on a form, what is the difference between Insert and Update operations?",
+    "options": [
+      "Insert creates a new record and Update saves changes, both remain on the form",
+      "Insert creates a new record and Update saves changes, both exit the form",
+      "Insert saves changes and exits the form, Update saves changes and remains on the form",
+      "Insert saves changes and remains on the form, Update saves changes and exits the form"
+    ],
+    "answer": 0,
+    "explanation": "Insert creates a new record based on the current form data, while Update saves changes to the current record. Both actions keep the user on the form.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 40,
+    "question": "How is the Event Log different from the Event Registry?",
+    "options": [
+      "Event Log contains generated Events, the Event Registry is a table of Event definitions",
+      "Event Log is formatted in the Log style, the Event Registry displays different fields",
+      "Event Log lists Events that were triggered by integrations, the Event Registry lists the Events that were triggered during the day",
+      "Event Log is the same as the Event Registry"
+    ],
+    "answer": 0,
+    "explanation": "The Event Registry defines available events, while the Event Log stores the actual events that have been generated and processed.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 41,
+    "question": "What is a Dictionary Override?",
+    "options": [
+      "A Dictionary Override is an incoming customer update in an Update Set which applies to the same objects as a newer local customer update",
+      "A Dictionary Override is the addition, modification, or removal of anything that could have an effect on IT services",
+      "A Dictionary Override is a task within a flow that requests an action before the flow can continue",
+      "A Dictionary Override sets field properties in extended tables"
+    ],
+    "answer": 3,
+    "explanation": "Dictionary Overrides allow administrators to modify inherited field properties on extended tables without affecting the parent table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 42,
+    "question": "Which group of permissions is used to control Application and Module access?",
+    "options": [
+      "Access Control Rules",
+      "UI Policies",
+      "Roles",
+      "Assignment Rules"
+    ],
+    "answer": 2,
+    "explanation": "Roles are used to grant users access to applications, modules, and specific platform functionality.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 43,
+    "question": "What is a Record Producer?",
+    "options": [
+      "A Record Producer is a type of Catalog Item that is used for Requests, not Services",
+      "A Record Producer creates user records",
+      "A Record Producer is a type of Catalog Item that provides easy ordering by bundling requests",
+      "A Record Producer is a type of a Catalog Item that allows users to create task-based records from the Service Catalog"
+    ],
+    "answer": 3,
+    "explanation": "Record Producers are catalog items that create records such as incidents, HR cases, or requests directly from the Service Catalog.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 44,
+    "question": "Create Incident, Password Reset, and Report outage: what do these services in the Service Catalog have in common?",
+    "options": [
+      "They direct the user to a record producer",
+      "They direct the user to a catalog property",
+      "They direct the user to a catalog UI policy",
+      "They direct the user to a catalog client script"
+    ],
+    "answer": 0,
+    "explanation": "These common Service Catalog functions are typically implemented using Record Producers because they generate records like incidents or requests.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 45,
+    "question": "What is the Import Set Table?",
+    "options": [
+      "A table where data will be placed, post-transformation",
+      "A table that determines relationships",
+      "A staging area for imported records",
+      "A repository for Update Set information"
+    ],
+    "answer": 2,
+    "explanation": "Import Set tables act as temporary staging tables where imported data is stored before being transformed into target tables.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 46,
+    "question": "What is a characteristic of importing data into ServiceNow?",
+    "options": [
+      "An existing Transform Map can be used one time on the same import set",
+      "Coalesce fields are used only after running Transform",
+      "Any user can manage and set up import sets",
+      "An existing Transform Map can be used multiple times on the same import set"
+    ],
+    "answer": 3,
+    "explanation": "Transform Maps can be reused multiple times against the same import set to test or rerun transformations.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 47,
+    "question": "What module in the Service Catalog application does an Administrator access to begin creating a new item?",
+    "options": [
+      "Maintain Categories",
+      "Maintain Items",
+      "Content Items",
+      "Items"
+    ],
+    "answer": 1,
+    "explanation": "Administrators typically use the Maintain Items module in the Service Catalog application to create and manage catalog items.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 48,
+    "question": "Which of the following allows a user to edit field values in a list without opening the form?",
+    "options": [
+      "Data Editor",
+      "Edit Menu",
+      "List Editor",
+      "Form Designer"
+    ],
+    "answer": 2,
+    "explanation": "List Editor enables inline editing directly from list views without opening the full record form.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 49,
+    "question": "Which three Variable Types can be added to a Service Catalog Item?",
+    "options": [
+      "True/False, Multiple Choice, and Ordered",
+      "True/False, Checkbox, and Number List",
+      "Number List, Single Line Text, and Reference",
+      "Multiple Choice, Select Box, and Checkbox"
+    ],
+    "answer": 3,
+    "explanation": "Multiple Choice, Select Box, and Checkbox are standard Service Catalog variable types used for collecting user input.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 50,
+    "question": "How are Workflows moved between instances?",
+    "options": [
+      "Workflows are moved using Update Sets",
+      "Workflows are moved using Transform Maps",
+      "Workflows are moved using Application Sets",
+      "Workflows cannot be moved between instances"
+    ],
+    "answer": 0,
+    "explanation": "Workflows are configuration changes and are migrated between instances using Update Sets.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 51,
+    "question": "The baseline Service Catalog homepage contains links to which of the following components?",
+    "options": [
+      "Record Producers, Order Guides, and Catalog Items",
+      "Order Guides, Item Variables, and flows",
+      "Order Guides, Catalog Items, and flows",
+      "Record Producers, Order Guides, and Item Variables"
+    ],
+    "answer": 0,
+    "explanation": "The baseline Service Catalog homepage contains links to Catalog Items, Record Producers, and Order Guides. These are the primary components users interact with to request services and create records.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 52,
+    "question": "Which of the following statements is true when a new table is created by extending another table?",
+    "options": [
+      "The new table archives the parent table and assumed its roles in the database",
+      "The new table inherits all of the Business Rules, Client Scripts, and UI Policies of the parent table, but none of the existing fields",
+      "The new table inherits all of the fields of the parent table and can also contain new fields unique to itself",
+      "The new table inherits all of the fields, but does not inherit Access Control rules, Client Scripts, and UI Policies of the parent table"
+    ],
+    "answer": 2,
+    "explanation": "When a table extends another table in ServiceNow, it inherits the parent table's fields, scripts, and behaviors. Administrators can also add unique fields to the child table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 53,
+    "question": "Where can Admins check which release is running on a ServiceNow instance?",
+    "options": [
+      "Memory Stats module",
+      "Stats module",
+      "System.upgraded table",
+      "Transactions log"
+    ],
+    "answer": 1,
+    "explanation": "The Stats module displays information about the current ServiceNow instance including the release and build version running on the system.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 54,
+    "question": "A knowledge article must be which of the following states to display to a user?",
+    "options": [
+      "Published",
+      "Drafted",
+      "Retired",
+      "Reviewed"
+    ],
+    "answer": 0,
+    "explanation": "Knowledge articles must be in the Published state to be visible and accessible to users.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 55,
+    "question": "What is the name of the conversational bot platform that provides assistance to help users obtain information, make decisions, and perform common tasks?",
+    "options": [
+      "Answer Agent",
+      "Live Feed",
+      "Virtual Agent",
+      "Connect Chat"
+    ],
+    "answer": 2,
+    "explanation": "Virtual Agent is ServiceNow's conversational chatbot platform that assists users through messaging interfaces.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 56,
+    "question": "What is the purpose of a Related List?",
+    "options": [
+      "To create a one-to-many relationship",
+      "To dot-walk to a core table",
+      "To present related fields",
+      "To present related records"
+    ],
+    "answer": 3,
+    "explanation": "Related Lists display records that are associated with the current record, such as incidents related to a user or tasks related to a request.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 57,
+    "question": "Which one of the following statements describes the purpose of a Service Catalog flow?",
+    "options": [
+      "A Service Catalog flow generates three basic components: item variable types, tasks, and approvals",
+      "Although a Service Catalog flow cannot send notifications, the flow drives complex fulfillment processes",
+      "A Service Catalog flow is used to drive complex fulfillment processes and sends notifications to defined users or groups",
+      "A Service Catalog flow generates three basic components: item variable types, tasks, and notifications"
+    ],
+    "answer": 2,
+    "explanation": "Service Catalog flows automate fulfillment processes, generate approvals and tasks, and can send notifications to users and groups.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 58,
+    "question": "Which term best describes something that is created, has work performed upon it, and is eventually moved to a state of closed?",
+    "options": [
+      "Report",
+      "Flow",
+      "Event",
+      "Task"
+    ],
+    "answer": 3,
+    "explanation": "A task is a work item in ServiceNow that progresses through lifecycle states until completion and closure.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 59,
+    "question": "Which are valid ServiceNow User Authentication Methods? (Choose three.)",
+    "options": [
+      "XML feed",
+      "Local database",
+      "LDAP",
+      "SSO",
+      "FTP authentication"
+    ],
+    "answer": [1, 2, 3],
+    "explanation": "ServiceNow supports Local Database authentication, LDAP integration, and Single Sign-On (SSO) for user authentication.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 60,
+    "question": "Access Control rules may be defined with which of the following permission requirements? (Choose three.)",
+    "options": [
+      "Roles",
+      "Conditional Expressions",
+      "Assignment Rules",
+      "Scripts",
+      "User Criteria",
+      "Groups"
+    ],
+    "answer": [0, 1, 3],
+    "explanation": "ACLs can require roles, conditions, and scripts to determine whether a user can access records or fields.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 61,
+    "question": "Which section of the ServiceNow UI allows you to perform a global search?",
+    "options": [
+      "Application Navigator",
+      "Banner frame",
+      "List pane",
+      "Content frame"
+    ],
+    "answer": 1,
+    "explanation": "The global search bar is located in the Banner Frame at the top of the ServiceNow interface.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 62,
+    "question": "How do you make a list filter available to everyone?",
+    "options": [
+      "Make active, assign a name, and save",
+      "Assign a group, set visibility, and save",
+      "Assign a name, set visibility, and save",
+      "Make active, set visibility, and save"
+    ],
+    "answer": 2,
+    "explanation": "To share a filter with everyone, you assign it a name, set the visibility to everyone, and save it.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 63,
+    "question": "What would NOT appear in the Application Navigator if `service` is typed into the filter field?",
+    "options": [
+      "Configuration > Business Services",
+      "Self-Service > Knowledge",
+      "Service Portal > Widgets",
+      "Incident > Assigned to me"
+    ],
+    "answer": 3,
+    "explanation": "Incident > Assigned to me does not contain the keyword 'service', so it would not appear in the filtered navigator results.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 64,
+    "question": "Which of the following is used to categorize, flag, and locate records?",
+    "options": [
+      "Search",
+      "Favorites",
+      "Tags",
+      "Bookmarks"
+    ],
+    "answer": 2,
+    "explanation": "Tags help users categorize and locate records quickly by applying labels to them.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 65,
+    "question": "Which tool should be used to populate commonly used fields in a form?",
+    "options": [
+      "Template",
+      "Reference Qualifier",
+      "Formatter",
+      "Assignment Rule"
+    ],
+    "answer": 0,
+    "explanation": "Templates allow administrators and users to prefill commonly used field values on forms.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 66,
+    "question": "How is a group defined in ServiceNow?",
+    "options": [
+      "A group is one record stored in the Group Type [sys_user_group_type] table",
+      "A group is one record stored in the Group [sys_user_group] table",
+      "A group defines a set of users that share the same location",
+      "A group defines a set of users that share the same job title"
+    ],
+    "answer": 1,
+    "explanation": "Groups are stored as records in the sys_user_group table and are used to organize users for assignments and access.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 67,
+    "question": "What is a role in ServiceNow?",
+    "options": [
+      "A role is one record in the Role [user_sys_role] table",
+      "A role is a set of modules for a particular application",
+      "A role is one record in the Role [sys_user_role] table",
+      "A role is a persona used in Live Feed Chat"
+    ],
+    "answer": 2,
+    "explanation": "Roles are stored in the sys_user_role table and define permissions granted to users or groups.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 68,
+    "question": "What is a Notification?",
+    "options": [
+      "A new Knowledge article created by a Business Rule",
+      "A tool for alerting users that events that concern them have occurred",
+      "A message through Connect related to a Change Request",
+      "An email file attachment"
+    ],
+    "answer": 1,
+    "explanation": "Notifications alert users through email, SMS, or push notifications when specific events occur in the platform.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 69,
+    "question": "Which one of the following is NOT a type of Visual Task Board?",
+    "options": [
+      "Flexible",
+      "Freeform",
+      "Feature",
+      "Guided board"
+    ],
+    "answer": 2,
+    "explanation": "Flexible, Freeform, and Guided are valid Visual Task Board types. Feature is not a VTB type.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 70,
+    "question": "What is (are) best practice(s) regarding users/groups/roles? (Choose two.)",
+    "options": [
+      "You should never assign roles to groups.",
+      "You should assign roles to users.",
+      "You should add users to groups.",
+      "You should assign roles to groups."
+    ],
+    "answer": [2, 3],
+    "explanation": "Best practice is to assign roles to groups and add users to groups. This simplifies user administration and access management.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 71,
+    "question": "What are two ways to generate an Event? (Choose two.)",
+    "options": [
+      "Business Rule",
+      "Workflow",
+      "Log entry",
+      "Knowledge article publication"
+    ],
+    "answer": [0, 1],
+    "explanation": "Events in ServiceNow are commonly generated through Business Rules and Workflows to trigger notifications or automated processes.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 72,
+    "question": "Which core table in the ServiceNow platform provides a series of standard fields used on each of the tables that extend it, such as the Incident [incident] and Problem [problem] tables?",
+    "options": [
+      "Task [task]",
+      "Assignment [assignment]",
+      "Service [service]",
+      "Workflow [workflow]"
+    ],
+    "answer": 0,
+    "explanation": "The Task table is a core base table extended by many operational tables like Incident and Problem.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 73,
+    "question": "Which of the following statements describes how data is organized in a table?",
+    "options": [
+      "A column is a field in the database and a record is one user",
+      "A column is one field and a record is one row",
+      "A column is one field and a record is one column",
+      "A column contains data from one user and a record is one set of fields"
+    ],
+    "answer": 1,
+    "explanation": "In a database table, columns represent fields and rows represent records.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 74,
+    "question": "What is a sys_id?",
+    "options": [
+      "Unique 32-character identifier that is assigned to every record",
+      "A client-side Business Rule",
+      "A server-side Business Rule",
+      "Unique 64-character identifier that is assigned to every record"
+    ],
+    "answer": 0,
+    "explanation": "Every record in ServiceNow has a unique 32-character sys_id used internally by the platform.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 75,
+    "question": "When creating a global custom table named `abc`, what is the table name that is automatically assigned by the platform?",
+    "options": [
+      "snc_abc",
+      "abc",
+      "u_abc",
+      "sys_abc"
+    ],
+    "answer": 2,
+    "explanation": "Custom tables created in the global scope automatically receive the prefix 'u_'.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 76,
+    "question": "Access Control rules may provide access security for which of the following database objects?",
+    "options": [
+      "For a specific role, group, or user",
+      "For a specific row, column, or table",
+      "For specific groups",
+      "For a specific CMDB Configuration item"
+    ],
+    "answer": 1,
+    "explanation": "ACLs secure tables, rows (records), and columns (fields) within the database.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 77,
+    "question": "What is the primary application used to load data into ServiceNow?",
+    "options": [
+      "Service Level Management",
+      "Configuration",
+      "System Import Sets",
+      "System Update Sets"
+    ],
+    "answer": 2,
+    "explanation": "The System Import Sets application is used to load and transform external data into ServiceNow.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 78,
+    "question": "Which of the following steps can be used to import new data into ServiceNow from a spreadsheet?",
+    "options": [
+      "Select Data Source, Schedule Transform",
+      "Load Data, Create Transform Map, Run Transform",
+      "Define Data Source, Select Transform Map, Run Transform",
+      "Select Import Set, Select Transform Map, Run Transform"
+    ],
+    "answer": 1,
+    "explanation": "The standard import process is: Load Data into an Import Set table, create a Transform Map, then run the Transform.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 79,
+    "question": "Which tool is used for creating dependencies between configuration items in the CMDB?",
+    "options": [
+      "CI Relationship Editor",
+      "CMDB Builder",
+      "CI Service Manager",
+      "CI Class Manager"
+    ],
+    "answer": 0,
+    "explanation": "The CI Relationship Editor is used to create and manage relationships between Configuration Items in the CMDB.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 80,
+    "question": "What is the difference between a UI Policy and Data Policy?",
+    "options": [
+      "Data Policies run when data is entered through the form, by an Import Set, or by web services, while UI Policies are set only by web services",
+      "Data Policies can be converted into UI Policies, but UI Policies cannot be converted into Data Policies",
+      "Data Policies run regardless of how data is entered into ServiceNow, while UI Policies are used for form interactions",
+      "Data Policies run only after UI Policies run successfully"
+    ],
+    "answer": 2,
+    "explanation": "UI Policies affect forms in the user interface, while Data Policies enforce rules regardless of how data enters the system.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 81,
+    "question": "Which one of the following is an accurate list of changes that are captured in an Update Set?",
+    "options": [
+      "Changes made to: tables, forms, schedules, and client scripts",
+      "Changes made to: tables, forms, Business Rules, and data records",
+      "Changes made to: tables, forms, groups, and configuration items (CIs)",
+      "Changes made to: tables, forms, views, and fields"
+    ],
+    "answer": 3,
+    "explanation": "Update Sets capture configuration changes such as forms, views, tables, and fields, but generally not data records.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 82,
+    "question": "What are the steps to retrieve an Update Set?",
+    "options": [
+      "Verify Update Set is Complete, Retrieve, Preview, Apply",
+      "Verify Update Set is Complete, Test Connection, Apply",
+      "Verify Update Set is Complete, Test Connection, Commit",
+      "Verify Update Set is Complete, Retrieve, Preview, Commit"
+    ],
+    "answer": 3,
+    "explanation": "The correct sequence is to complete the update set, retrieve it, preview for conflicts, and commit it to apply the changes.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 83,
+    "question": "IntegrationHub enables execution of third-party APIs as a part of a flow. These integrations are referred to as",
+    "options": [
+      "an action",
+      "a spoke",
+      "a connection",
+      "an integration step"
+    ],
+    "answer": 1,
+    "explanation": "IntegrationHub uses spokes to connect with external systems and APIs.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 84,
+    "question": "Which of the following protects applications by identifying and restricting access to available files and data?",
+    "options": [
+      "Application Configuration",
+      "Verbose Log",
+      "Access Control Rules",
+      "Application Scope"
+    ],
+    "answer": 3,
+    "explanation": "Application Scope isolates application resources and protects files and data from unauthorized access by other applications.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 85,
+    "question": "Which one statement correctly describes Access Control rule evaluation?",
+    "options": [
+      "Table access rules are evaluated from the general to the specific",
+      "If more than one rule applies to a record, the older rule is evaluated first",
+      "If a row level rule and a field level rule exist, both rules must be true before an operation is allowed",
+      "The role with the most permissions evaluates the rules first."
+    ],
+    "answer": 2,
+    "explanation": "Both row-level and field-level ACLs must pass before a user is granted access to a field.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 86,
+    "question": "ServiceNow contains a resource which provides a standard and shared set of service related definitions and a CMDB framework. What resource do these statements describe?",
+    "options": [
+      "Common Services Data Model (CSDM)",
+      "Information Technology Service Management (ITSM)",
+      "Configuration Management Database (CMDB)",
+      "Information Technology Infrastructure Library (ITIL)"
+    ],
+    "answer": 0,
+    "explanation": "CSDM provides a standardized framework for modeling services and CMDB data across the platform.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 87,
+    "question": "An IT manager is responsible for the Network and Hardware assignment groups, but cannot see any tasks on the Service Desk > My Groups Work list. What could explain this?",
+    "options": [
+      "The Service Desk > My Groups Work list shows active work tasks that are not yet assigned.",
+      "The manager does not have the itil role.",
+      "The manager is not a member of the Service Desk group.",
+      "The manager is not a member of the Network and Hardware groups.",
+      "The Assignment Group manager field is empty."
+    ],
+    "answer": 3,
+    "explanation": "Users must be members of assignment groups to view tasks assigned to those groups in My Groups Work.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 88,
+    "question": "What do you need to do before you can use an Application-based trigger in your flow?",
+    "options": [
+      "Activate application trigger spoke",
+      "Activate trigger security rules",
+      "Activate application spoke, and plug-ins as needed",
+      "Assign Application trigger role [sn_app_trigger_write] to SME",
+      "Activate application plugins only"
+    ],
+    "answer": 2,
+    "explanation": "Application-based triggers require the related application spoke and supporting plugins to be activated.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 89,
+    "question": "The ServiceNow platform includes which types of interfaces? (Choose three.)",
+    "options": [
+      "Now Mobile Apps",
+      "Agent Control Center",
+      "Back Office Dashboard",
+      "Service Portals",
+      "Now Platform User Interfaces",
+      "Field Service Taskboard"
+    ],
+    "answer": [0, 3, 4],
+    "explanation": "ServiceNow interfaces include the standard Now Platform UI, Service Portals, and Now Mobile Apps.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 90,
+    "question": "Which of the following are not included in an Update Set, by default? (Choose four.)",
+    "options": [
+      "Homepages",
+      "Data",
+      "Published Workflows",
+      "Business Rules",
+      "Schedules",
+      "Database changes",
+      "Related Lists",
+      "Report Definitions",
+      "Scheduled Jobs",
+      "Client Scripts",
+      "Views"
+    ],
+    "answer": [0, 1, 2, 4],
+    "explanation": "Homepages, data, published workflows, and schedules are not captured by default in Update Sets.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 91,
+    "question": "You are showing your customer a new form that you have created for their new application. They would like to add a field to the form. Where could you do that? (Choose two.)",
+    "options": [
+      "Select Fields and Columns module",
+      "Right click on form header, select Configure > Form Layout",
+      "Click on context menu, select Configure > Form Designer",
+      "Select Field Class Manager module"
+    ],
+    "answer": [1, 2],
+    "explanation": "Fields can be added to forms using Form Layout or Form Designer from the Configure menu.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 92,
+    "question": "Which ServiceNow resource is a framework that ensures the data your ServiceNow application requires maps correctly to the appropriate CMDB tables?",
+    "options": [
+      "Common Service Data Model (CSDM)",
+      "Service Mapping Utility (SMU)",
+      "Service Schema Map (SSM)",
+      "CMDB Class Manager (CMDBCM)",
+      "CI Class Manager (CICM)"
+    ],
+    "answer": 0,
+    "explanation": "CSDM standardizes how service and CMDB data should be structured and mapped.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 93,
+    "question": "What do you activate when you want to add applications or functionality within your development instance?",
+    "options": [
+      "App Package",
+      "Updated Pack",
+      "Patch",
+      "Plugin",
+      "App Updated Set"
+    ],
+    "answer": 3,
+    "explanation": "Plugins are activated to enable additional functionality and applications in ServiceNow.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 94,
+    "question": "What field contains a record's 32-character, unique identifier?",
+    "options": [
+      "sn_rec_id",
+      "rec_id",
+      "u_id",
+      "sys_id",
+      "sn_gu_id",
+      "sn_sys_id",
+      "id"
+    ],
+    "answer": 3,
+    "explanation": "The sys_id field uniquely identifies each record in the platform.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 95,
+    "question": "Your company wants only first line workers to order a special T-shirt. How would you ensure that only first line workers can submit the order?",
+    "options": [
+      "Create Record Producer and use the Available For list to specify First Line [sn_first_line] role",
+      "Create Catalog Item and use the Not Available list to specify the Manager Group",
+      "Create Catalog Item and use the Available For list to specify ITIL [itil] role",
+      "Create Order Guide and use the User Criteria list to specify First Line [sn_first_line] role"
+    ],
+    "answer": 3,
+    "explanation": "User Criteria control who can access Service Catalog items and Order Guides. This is the correct way to limit access to first line workers.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 96,
+    "question": "What is used frequently to move customizations from one instance to another?",
+    "options": [
+      "Update Sets",
+      "Code Sets",
+      "Update Packs",
+      "Configuration Logs",
+      "Remote Sets",
+      "Local Sets",
+      "Code Packs"
+    ],
+    "answer": 0,
+    "explanation": "Update Sets are the standard mechanism for moving configuration changes between instances.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 97,
+    "question": "What icon do you use to change the label on a Favorite?",
+    "options": [
+      "Clock",
+      "Hamburger",
+      "Pencil",
+      "Three dots",
+      "Triangle",
+      "Star"
+    ],
+    "answer": 2,
+    "explanation": "The Pencil icon is used to edit or rename Favorites in the Application Navigator.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 98,
+    "question": "What needs to be specified, when creating a Business Rule? (Choose four.)",
+    "options": [
+      "UI action",
+      "Table",
+      "Fields to update",
+      "Who can run",
+      "Script to run",
+      "Application scope",
+      "Update set",
+      "Timing",
+      "Condition to evaluate"
+    ],
+    "answer": [1, 4, 7, 8],
+    "explanation": "Business Rules require the table, script, timing, and condition to determine when and how the rule executes.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 99,
+    "question": "What feature can track the amount of time that a task has been open, to ensure that tasks are completed within an allotted time?",
+    "options": [
+      "Task Escalation Clock",
+      "Service Level Agreements",
+      "Inactivity Monitor",
+      "Response Time Clock",
+      "Business Time Remaining"
+    ],
+    "answer": 1,
+    "explanation": "SLAs track response and resolution times to ensure tasks are completed within agreed service timelines.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 100,
+    "question": "What is a quick way to create a report from a list view?",
+    "options": [
+      "Click on filter breadcrumb, drag and drop on the Report > Create New module",
+      "Click Funnel, define filter conditions, click Create Report",
+      "Click Context Menu, select Create Report",
+      "Apply filter, right click on column header, select Bar Chart",
+      "Apply filter, right click on column header, select Create Report"
+    ],
+    "answer": 4,
+    "explanation": "A quick way to create a report is to apply a filter, then right-click a column header and select Create Report.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 101,
+    "question": "What import utility do you use when the field names on the import set match the name of the fields on the Target table?",
+    "options": [
+      "Schema Mapping",
+      "Automatic Mapping",
+      "Mapping Assist",
+      "Mapping Dashboard"
+    ],
+    "answer": 1,
+    "explanation": "Automatic Mapping automatically maps fields when the import set field names match the target table field names.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 102,
+    "question": "As an IT employee what interface would you use, if you wanted to browse internal IT documentation, like troubleshooting scripts and FAQs?",
+    "options": [
+      "Knowledge",
+      "ServiceNow Wiki",
+      "Knowledge Now",
+      "SharePoint",
+      "Stack Overflow"
+    ],
+    "answer": 0,
+    "explanation": "The Knowledge application is used to browse internal documentation, FAQs, and troubleshooting guides.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 103,
+    "question": "A new Service Desk employee in Latin America complains that the create dates and times are incorrect on their Incident list. What would you suggest to fix this issue?",
+    "options": [
+      "Have them clear their cache.",
+      "Have them use the gear icon to set the employee's time zone.",
+      "Recommend they use Chrome, instead of Explorer.",
+      "Use the system properties to correct the instance's time zone.",
+      "Have them correct the time zone on their computer."
+    ],
+    "answer": 1,
+    "explanation": "Users can correct date and time display issues by updating their personal time zone settings using the gear/settings icon.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 104,
+    "question": "What are three security modules often used by the System Administrator? (Choose three.)",
+    "options": [
+      "System Properties > Security",
+      "Utilities > Migrate Security",
+      "System Security > Security",
+      "Self-Service > My Access",
+      "System Security > Access Control (ACL)",
+      "Password Management > Security Questions",
+      "System Security > High Security Settings"
+    ],
+    "answer": [0, 4, 6],
+    "explanation": "Administrators commonly use Security Properties, ACLs, and High Security Settings modules to manage security.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 105,
+    "question": "When testing a catalog item, having a manager approval flows, which of these best practices would you follow? (Choose three.)",
+    "options": [
+      "Make sure the latest flows are activated.",
+      "Use the instance Incognito setting to quickly toggle between requester and approver.",
+      "Impersonate the requester to ensure the form works.",
+      "Make sure the requester's user record has a manager specified.",
+      "Create and select your Testing Update Set, before starting the test cases.",
+      "Use your Admin account, so you can approve the items quickly."
+    ],
+    "answer": [0, 2, 3],
+    "explanation": "Testing approval flows requires active flows, impersonation testing, and ensuring the requester has a manager defined.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 106,
+    "question": "What is a no-code approach to control the mandatory or read-only state of a form field?",
+    "options": [
+      "UI Action",
+      "Client Script",
+      "UI Script",
+      "UI Rule",
+      "UI Policy"
+    ],
+    "answer": 4,
+    "explanation": "UI Policies allow administrators to make fields mandatory, visible, or read-only without scripting.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 107,
+    "question": "When moving multiple update sets at one time, what might you do to facilitate the move?",
+    "options": [
+      "Batch",
+      "Verify",
+      "Test",
+      "Preview"
+    ],
+    "answer": 0,
+    "explanation": "Batch update set processing helps move multiple update sets together efficiently.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 108,
+    "question": "What is specified in an Access Control rule?",
+    "options": [
+      "Groups, Conditional Expressions and Workflows",
+      "Table Schema, CRUD, and User Authentication",
+      "Object and Operation being secured; Permissions required to access the object",
+      "security_admin"
+    ],
+    "answer": 2,
+    "explanation": "ACLs define the object and operation being secured along with the permissions needed for access.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 109,
+    "question": "Which icon would you double click, to expand and collapse the list of all Applications and Modules?",
+    "options": [
+      "Star",
+      "Clock",
+      "Application",
+      "Funnel"
+    ],
+    "answer": 2,
+    "explanation": "The Application icon is used to expand and collapse the Application Navigator.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 110,
+    "question": "What do you call any component that needs to be managed in order to deliver services?",
+    "options": [
+      "CSDM Items",
+      "CMDB",
+      "Configuration item",
+      "Service Offerings",
+      "Asset"
+    ],
+    "answer": 2,
+    "explanation": "A Configuration Item (CI) is any component managed to deliver IT services.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 111,
+    "question": "A new service catalog item is being developed, but should only be visible to managers inside the HR Department. What method would you use to fulfill this requirement?",
+    "options": [
+      "Specify the Dept_Mgr role on the catalog content block",
+      "Add the Department Manager group to the catalog item's user criteria",
+      "Add the Department Manager group to the catalog item's ACL",
+      "Only publish the item in the HR service catalog",
+      "Use a Dept_Mgr ACL on the HR service catalog"
+    ],
+    "answer": 1,
+    "explanation": "User Criteria controls visibility of catalog items for specific groups or users.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 112,
+    "question": "A user wants to create a set of filter conditions, where they want to show records which satisfy two conditions: Incidents where the state is Closed and Assignment Group is Network. After clicking the Funnel icon, what should the user do?",
+    "options": [
+      "Define the first condition; click AND button; define second condition; click Run",
+      "Define the first condition; click AND button; define second condition; press enter",
+      "Define the first condition; click OR button; define second condition; press enter",
+      "Define the first condition; click > icon on breadcrumb, define second condition; click Run",
+      "Define the first condition; click > icon on breadcrumb, define second condition; press enter"
+    ],
+    "answer": 0,
+    "explanation": "To filter records matching both conditions, use the AND condition and click Run.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 113,
+    "question": "Access Control rules are applied to a specific table, like the Incident table. What is the object name for a rule that is specific to the Incident table and the Major Incident field?",
+    "options": [
+      "Incident.Major_Incident",
+      "incident=>major_incident",
+      "incident<=>major_incident",
+      "incident||major_incident",
+      "incident.major_incident"
+    ],
+    "answer": 4,
+    "explanation": "Field-level ACL naming format uses table.field notation, such as incident.major_incident.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 114,
+    "question": "Two departments (HR Onboarding and Facilities) require the same Event Room Set Up request item in different catalogs. What should you do?",
+    "options": [
+      "Create separate catalog items for each department",
+      "Create one Catalog Item for Event Room Set Up and publish to both Catalogs.",
+      "Create one Catalog Item and publish to a Parent Catalog.",
+      "Create one Catalog Item and use ACLs to control access."
+    ],
+    "answer": 1,
+    "explanation": "A single catalog item can be published to multiple catalogs to avoid duplication.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 115,
+    "question": "After finishing your work on High Security Settings, what do you do to return to normal admin security levels?",
+    "options": [
+      "Select Normal role",
+      "Log out and back in",
+      "Use System Administration > Normal Security module",
+      "Select Global Update Set",
+      "End Impersonation"
+    ],
+    "answer": 1,
+    "explanation": "Logging out and back in resets elevated security privileges.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 116,
+    "question": "What type of field allows you to look up values from one other table?",
+    "options": [
+      "Reference",
+      "Verity",
+      "Options",
+      "Selections",
+      "Dot walk",
+      "Lookup"
+    ],
+    "answer": 0,
+    "explanation": "Reference fields allow records to reference values from another table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 117,
+    "question": "Which module would you use to create a new automation of business logic such as approvals, tasks, and notifications?",
+    "options": [
+      "Process Automation > Flow Designer",
+      "Process Automation > Flow Administration",
+      "Process Automation > Workflow Editor",
+      "Process Automation > Process Flow",
+      "Process Automation > Active Flows"
+    ],
+    "answer": 0,
+    "explanation": "Flow Designer is the recommended tool for creating automations involving tasks, approvals, and notifications.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 118,
+    "question": "A department manager asks an analyst to build some reports. Where do you recommend the analyst start?",
+    "options": [
+      "Report Dashboard > Create New",
+      "Reports > Getting Started",
+      "Performance Analytics > Reports",
+      "Self-Service > Reports",
+      "Reports > Create New"
+    ],
+    "answer": 4,
+    "explanation": "Reports > Create New is the standard starting point for building reports.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 119,
+    "question": "What are the steps for applying an update set to an instance?",
+    "options": [
+      "Retrieve, Preview, Commit",
+      "Specify, Transform, Apply",
+      "Retrieve, Assess, Apply",
+      "Get, Test, Push",
+      "Pull, Review, Push"
+    ],
+    "answer": 0,
+    "explanation": "Applying an update set involves retrieving it, previewing for conflicts, and committing it.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 120,
+    "question": "When importing spreadsheet data into ServiceNow, in which step does the data get written to the receiving table?",
+    "options": [
+      "Run Transform",
+      "Run Import",
+      "Import Dataset",
+      "Execute Transform",
+      "Schedule Transform"
+    ],
+    "answer": 0,
+    "explanation": "The transform step writes the imported data from the import set into the target table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 121,
+    "question": "What would you do, on a list, if you wanted to show the records in groups, based on the column category? (Choose two.)",
+    "options": [
+      "On list Context Menu, select Group By > Category",
+      "On the Filter Menu, select Group By > Category",
+      "Click Group On icon, select Category",
+      "On Navigator Filter, type tablename.group.category and press enter",
+      "On the Category column title, click Context menu > Group By Category"
+    ],
+    "answer": [0, 4],
+    "explanation": "Grouping records can be done through the list context menu or directly from a column header context menu.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 122,
+    "question": "Which collaboration tool is available from the banner, using the bubble icon?",
+    "options": [
+      "Now Messenger",
+      "Agent Chat",
+      "Connect Chat",
+      "Collaborate Now",
+      "Live Feed"
+    ],
+    "answer": 2,
+    "explanation": "Connect Chat is accessed through the bubble icon in the banner.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 123,
+    "question": "On the knowledge base record, which tab would you use to define which users are not able to write articles to the knowledge base?",
+    "options": [
+      "Can Contribute",
+      "Cannot Author",
+      "Cannot Contribute",
+      "Cannot Write",
+      "Read Only"
+    ],
+    "answer": 2,
+    "explanation": "The Cannot Contribute tab restricts users from authoring articles.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 124,
+    "question": "Which features allow you to update multiple records at one time? (Choose two.)",
+    "options": [
+      "List Editor",
+      "Field Update Action",
+      "Bulk Record Update",
+      "Data Remediation Dashboard",
+      "Update Selected Action"
+    ],
+    "answer": [0, 4],
+    "explanation": "List Editor and Update Selected allow bulk updating of multiple records.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 125,
+    "question": "Categories in the knowledge base, by default, can be created and edited by which knowledge workers? (Choose two.)",
+    "options": [
+      "Knowledge Authors",
+      "Knowledge Contributors",
+      "Knowledge Controller",
+      "Knowledge Managers",
+      "Knowledge Category Managers",
+      "Knowledge Submitters",
+      "Knowledge Owners",
+      "Knowledge Taxonomy Owner"
+    ],
+    "answer": [3, 4],
+    "explanation": "Knowledge Managers and Knowledge Category Managers manage knowledge categories.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 126,
+    "question": "Which collaboration tool opens a sidebar and allows you to create new conversations with other ServiceNow users?",
+    "options": [
+      "Skype Now",
+      "Collaborate Now",
+      "Agent Messenger",
+      "Agent Chat",
+      "Connect Chat"
+    ],
+    "answer": 4,
+    "explanation": "Connect Chat provides a sidebar for starting conversations with other users.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 127,
+    "question": "What module would you use if you wanted to view a list of all of the fields on the Incident table? (Choose two.)",
+    "options": [
+      "Tables & Columns",
+      "Dictionary",
+      "Data Class Manager",
+      "Dictionary Dashboard",
+      "Database View",
+      "Schema"
+    ],
+    "answer": [0, 1],
+    "explanation": "Tables & Columns and Dictionary modules display table fields and metadata.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 128,
+    "question": "What component causes a flow to run after a record has been created or updated?",
+    "options": [
+      "Date-based trigger",
+      "On-change trigger",
+      "Record-based trigger",
+      "Application-based trigger",
+      "Updated-date trigger"
+    ],
+    "answer": 2,
+    "explanation": "Record-based triggers start flows when records are inserted or updated.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 129,
+    "question": "What type of field is Boolean and appears as a check box?",
+    "options": [
+      "Yes/No",
+      "True/False",
+      "On/Off",
+      "Binary",
+      "0/1"
+    ],
+    "answer": 1,
+    "explanation": "True/False fields are Boolean fields displayed as checkboxes.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 130,
+    "question": "Which module is used to access the knowledge bases which are available to you?",
+    "options": [
+      "Knowledge > Home",
+      "Self Service > Knowledge",
+      "Knowledge > All",
+      "Knowledge > Knowledge Bases",
+      "Knowledge > Overview"
+    ],
+    "answer": 1,
+    "explanation": "Self Service > Knowledge provides access to available knowledge bases and articles.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 131,
+    "question": "A customer requests that Incident numbers should be read only and Short Description mandatory on insert across all applications. Which type of policy would you use?",
+    "options": [
+      "Data Quality Policy",
+      "Dictionary Design Policy",
+      "UI Data Policy",
+      "UI Policy",
+      "Field Criteria Policy",
+      "Data Policy"
+    ],
+    "answer": 5,
+    "explanation": "Data Policies enforce field requirements across all interfaces and data entry methods.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 132,
+    "question": "What type of user (persona) has clearly defined paths and workflows in the platform and have one or more roles?",
+    "options": [
+      "Workflow User",
+      "Request Fulfiller",
+      "ITSM User",
+      "Approving Manager",
+      "Service Desk User",
+      "Process User"
+    ],
+    "answer": 1,
+    "explanation": "Request Fulfillers work on requests and tasks using defined workflows and roles.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 133,
+    "question": "Which module would you use to customize your instances banner image, text and colors?",
+    "options": [
+      "System UI > UI Pages > Branding",
+      "Service Portal > Portals > Branding",
+      "System Properties > Basic Configuration UI16",
+      "System Properties > Branding",
+      "Homepage Admin > Pages > Branding"
+    ],
+    "answer": 2,
+    "explanation": "Basic Configuration UI16 is used to customize branding elements like banner image and colors.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 134,
+    "question": "Which database provides a logical model of your company infrastructure by identifying, controlling, maintaining and verifying CIs that exist?",
+    "options": [
+      "IMDB",
+      "ITSM",
+      "CSDM",
+      "CMDB",
+      "LDAP"
+    ],
+    "answer": 3,
+    "explanation": "The CMDB stores and manages Configuration Items and their relationships.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 135,
+    "question": "Which module is used as the first step for importing data?",
+    "options": [
+      "Coalesce Data",
+      "Transform Data",
+      "Import Data",
+      "Load Data"
+    ],
+    "answer": 3,
+    "explanation": "Load Data is the first step in the import process before transformation.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 136,
+    "question": "When you need to orchestrate business processes across services with little technical user knowledge, which utility would you use?",
+    "options": [
+      "Flow Manager",
+      "Flow Designer",
+      "Flow Editor",
+      "Workflow Editor",
+      "Workflow Designer"
+    ],
+    "answer": 1,
+    "explanation": "Flow Designer provides low-code workflow orchestration across services.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 137,
+    "question": "When a user reports that they are not able to see modules on the application navigator, what can you do, to see what modules are visible to them?",
+    "options": [
+      "Look up their password",
+      "Initiate a Connect Chat session",
+      "Install the Bomgar plug-in",
+      "Impersonate the user",
+      "Launch a NowChat window"
+    ],
+    "answer": 3,
+    "explanation": "Impersonation allows administrators to see the platform exactly as the user sees it.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 138,
+    "question": "What is a key difference between Reporting and Performance Analytics?",
+    "options": [
+      "Performance Analytics contains snapshots of data taken over time; Reporting shows only current data.",
+      "Performance Analytics can show trends; Reports cannot.",
+      "Reports can be run on a schedule; Performance Analytics cannot.",
+      "Performance Analytics data can be published to dashboards; Reports cannot.",
+      "Performance Analytics shows KPIs; Reporting does not."
+    ],
+    "answer": 0,
+    "explanation": "Performance Analytics stores historical snapshots for trend analysis, while reports display current data.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 139,
+    "question": "A customer wants Priority values changed to P1, P2, P3, P4 consistently across all Tasks. Right click on Priority and select what?",
+    "options": [
+      "Configure Lists",
+      "Show Options",
+      "Configure Task",
+      "Show Choices",
+      "Show Choice List",
+      "Configure Options"
+    ],
+    "answer": 4,
+    "explanation": "Show Choice List opens the configuration for modifying choice values like Priority.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 140,
+    "question": "Which module would you use to create a new notification?",
+    "options": [
+      "System Notification > Email > Notifications",
+      "Administration > Notification Overview",
+      "System Properties > Email > Settings",
+      "User Preferences > Email > Notifications",
+      "Click Gear > Notifications > New"
+    ],
+    "answer": 0,
+    "explanation": "Notifications are created under System Notification > Email > Notifications.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 141,
+    "question": "When designing a flow, how do you reference data from a record, in that flow?",
+    "options": [
+      "Drag the table icon onto the flow definition",
+      "Use the condition builder",
+      "Specify the source table on the data pill related list",
+      "Drag the data pill onto the flow definition",
+      "Add the table reference using the slush bucket"
+    ],
+    "answer": 3,
+    "explanation": "Data pills are used in Flow Designer to reference and pass record data between actions.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 142,
+    "question": "On the Reports page, what sections allow you to see which reports are visible to different audiences? (Choose four.)",
+    "options": [
+      "Group",
+      "Department",
+      "My reports",
+      "Team",
+      "Dashboards",
+      "Global",
+      "Admin",
+      "Analytics",
+      "All",
+      "Company"
+    ],
+    "answer": [2, 5, 8, 9],
+    "explanation": "Report visibility sections commonly include My Reports, Global, All, and Company.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 143,
+    "question": "Which tool is used to define relationships between fields in an import set table and a target table?",
+    "options": [
+      "Transform Schema",
+      "Schema Map",
+      "Dictionary Map",
+      "Transform Map",
+      "Field Transformer",
+      "Import Designer"
+    ],
+    "answer": 3,
+    "explanation": "Transform Maps define mappings between import set fields and target table fields.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 144,
+    "question": "Which ServiceNow capability provides assistance to help users obtain information, make decisions, and perform common work tasks via a messaging interface?",
+    "options": [
+      "Agent Workspace",
+      "Chat bot",
+      "Virtual Agent",
+      "Knowledge Chat",
+      "Now Support"
+    ],
+    "answer": 2,
+    "explanation": "Virtual Agent provides conversational assistance through a messaging interface.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 145,
+    "question": "Which feature allows you to automate business logic for a particular application or process such as approvals, tasks notifications, and record operations?",
+    "options": [
+      "Flows",
+      "Action Sequences",
+      "Action Sets",
+      "Task Flows",
+      "Flow Diagrams"
+    ],
+    "answer": 0,
+    "explanation": "Flows automate business processes, approvals, notifications, and record actions.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 146,
+    "question": "From a form, what would you click to add additional fields to the form? (Choose two.)",
+    "options": [
+      "Context Menu > Form > Layout",
+      "Context Menu > Configure > Form Layout",
+      "Context Menu > Configure > Form Design",
+      "Right click on header > Add > Field",
+      "Context Menu > Form > Designer",
+      "Right click on header > Configure > UX Dashboard"
+    ],
+    "answer": [1, 2],
+    "explanation": "Fields are added to forms through Form Layout or Form Design configuration options.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 147,
+    "question": "What is the name of the table relationship, where two or more tables are related in a bi-directional relationship, so that the related records are visible from both tables in a related list?",
+    "options": [
+      "Database View",
+      "Many to Many",
+      "One to Many",
+      "Extended"
+    ],
+    "answer": 1,
+    "explanation": "Many-to-Many relationships allow records from two tables to relate bidirectionally.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 148,
+    "question": "On a Form header, what is the three bar icon called?",
+    "options": [
+      "Pancake icon",
+      "Additional Actions or Context Menu",
+      "Hamburger icon",
+      "Cake icon"
+    ],
+    "answer": 1,
+    "explanation": "The three-line icon on a form header is called the Additional Actions or Context Menu.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 149,
+    "question": "Group records are stored in which table?",
+    "options": [
+      "Group [sn_user_group]",
+      "Group [sys_user_group]",
+      "Group [s_sys_group]",
+      "Group [u_sys_group]"
+    ],
+    "answer": 1,
+    "explanation": "ServiceNow stores groups in the sys_user_group table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 150,
+    "question": "What function do you use to add buttons, links, and context menu items on forms and lists?",
+    "options": [
+      "UI Policies",
+      "UI Settings",
+      "UI Actions",
+      "UI Config"
+    ],
+    "answer": 2,
+    "explanation": "UI Actions create buttons, links, and context menu items on forms and lists.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 151,
+    "question": "On a Business Rule, the When setting determines at what point the rule executes. What are the options for specifying that timing?",
+    "options": [
+      "Before, After, Async, Display",
+      "Prior to, Synchronous, on Update",
+      "Insert, Update, Delete, Query",
+      "Before, Synchronous, Scheduled Job, View"
+    ],
+    "answer": 0,
+    "explanation": "Business Rules can run Before, After, Async, or Display depending on execution timing.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 152,
+    "question": "What are different types of Data Sources, which may be imported into ServiceNow? (Choose four.)",
+    "options": [
+      "Local Sources (XML, CSV, Excel)",
+      "Implementation Spoke",
+      "DataHub",
+      "JDBC Connection",
+      "Network Server",
+      "LDAP Connection"
+    ],
+    "answer": [0, 3, 4, 5],
+    "explanation": "ServiceNow supports imports from local files, JDBC connections, network servers, and LDAP sources.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 153,
+    "question": "What are the components that make up a filter condition? (Choose three.)",
+    "options": [
+      "Operator",
+      "Match Criteria",
+      "Value",
+      "Column",
+      "Field"
+    ],
+    "answer": [0, 2, 4],
+    "explanation": "A filter condition consists of a Field, an Operator, and a Value.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 154,
+    "question": "When impersonating a user for testing purposes, what is the best way to return the instance, logged in with your user account?",
+    "options": [
+      "Turn your computer off and on again",
+      "Clear browser cache",
+      "End Impersonation",
+      "Log out and back in"
+    ],
+    "answer": 2,
+    "explanation": "Use End Impersonation to safely return to your own account.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 155,
+    "question": "What controls the publishing and retiring process for knowledge articles?",
+    "options": [
+      "Approval Policies",
+      "Approval Definitions",
+      "Workflow Designer",
+      "Workflows",
+      "State Lifecycle"
+    ],
+    "answer": 3,
+    "explanation": "Knowledge article publishing and retirement are controlled through workflows.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 156,
+    "question": "What type of query allows you to filter list data using normal words, instead of the condition builder?",
+    "options": [
+      "Natural Language Query",
+      "Alexa Query",
+      "Machine Learning Query",
+      "Predictive Intelligence Query",
+      "Auto-suggest Query"
+    ],
+    "answer": 0,
+    "explanation": "Natural Language Query allows filtering records using plain language.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 157,
+    "question": "Tables may have One-to-Many relationships. From the Service Catalog, what are examples of tables having a one-to-many relationship? (Choose three.)",
+    "options": [
+      "One Approval can have many Requests",
+      "One Request can have many Requested Items",
+      "One Requested Item can have many Approvals",
+      "One Requested Item can have many Catalog Tasks",
+      "One Cart can have many Requests"
+    ],
+    "answer": [1, 2, 3],
+    "explanation": "A Request can contain multiple Requested Items, and Requested Items can have many Approvals and Catalog Tasks.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 158,
+    "question": "On a filter condition, which component is always a choice list?",
+    "options": [
+      "Operator",
+      "Filter Criteria",
+      "Operation",
+      "Match Criteria"
+    ],
+    "answer": 0,
+    "explanation": "Operators are predefined selectable values in filter conditions.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 159,
+    "question": "A Role is defined as what?",
+    "options": [
+      "A collection of permissions",
+      "A set of user access policies",
+      "A Persona in a workflow",
+      "A set of access control rules"
+    ],
+    "answer": 0,
+    "explanation": "Roles are collections of permissions assigned to users or groups.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 160,
+    "question": "A user is complaining that they are seeing a blank page when they click Create New from your custom Inventory application. They can see the application and module. What could be the cause?",
+    "options": [
+      "Create New module has a broken link",
+      "Known intermittent issue with UI15",
+      "User should use Chrome instead of Explorer",
+      "User has read role, but not the write role on the Inventory table",
+      "User session has timed out"
+    ],
+    "answer": 3,
+    "explanation": "Users need write access to create records; otherwise the form may appear blank or inaccessible.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 161,
+    "question": "Automated Chatting agent available on the service portal is commonly referred to as?",
+    "options": [
+      "Agentless Bot",
+      "Chatbot",
+      "Alexa",
+      "System Bot",
+      "Virtual Agent"
+    ],
+    "answer": 4,
+    "explanation": "ServiceNow’s automated conversational assistant is called Virtual Agent.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 162,
+    "question": "What helps users perform common tasks, obtain information, and make decisions?",
+    "options": [
+      "Virtual Agent",
+      "Virtual Attendant",
+      "Jarvis",
+      "Augmented Attendant",
+      "Alexa Now"
+    ],
+    "answer": 0,
+    "explanation": "Virtual Agent assists users with tasks, information, and decisions.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 163,
+    "question": "What is a conversation bot that provides help to users day or night?",
+    "options": [
+      "Virtual Attendant",
+      "Watson",
+      "Virtual Agent",
+      "Augmented Agent",
+      "IA Agent"
+    ],
+    "answer": 2,
+    "explanation": "Virtual Agent provides 24/7 conversational assistance.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 164,
+    "question": "How can users interact with agents at their convenience through Virtual Agent?",
+    "options": [
+      "Synchronous chat in the web channel",
+      "Asynchronous chat in the web channel",
+      "Proactive Messaging in the web channel",
+      "Offline mode in the web channel"
+    ],
+    "answer": 1,
+    "explanation": "Virtual Agent supports asynchronous chat interactions.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 165,
+    "question": "Virtual Agent capabilities include which three of the following?",
+    "options": [
+      "Answering FAQs",
+      "Elevated role functions",
+      "Providing tutorial information",
+      "Performing diagnostics",
+      "Translating conversations"
+    ],
+    "answer": [0, 2, 3],
+    "explanation": "Virtual Agent can answer FAQs, provide tutorials, and perform diagnostics.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 166,
+    "question": "Select three things a Virtual Agent can access:",
+    "options": [
+      "Flows & Workflows",
+      "Knowledge Bases",
+      "Service Catalog",
+      "Playbooks created with Process Automation Designer",
+      "System records"
+    ],
+    "answer": [1, 2, 4],
+    "explanation": "Virtual Agent commonly integrates with Knowledge Bases, Service Catalog, and system records.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 167,
+    "question": "Which capability allows end users to configure virtual agent to intercept and help resolve submitted incidents?",
+    "options": [
+      "Incident Intercept Resolution",
+      "Problem Auto Resolution",
+      "Web Intelligence",
+      "Issue Auto Resolution",
+      "Virtual Agent helper",
+      "Ticket Resolver"
+    ],
+    "answer": 0,
+    "explanation": "Incident Intercept Resolution helps Virtual Agent resolve issues before ticket submission.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 168,
+    "question": "Restate three support tasks can be automated using a virtual agent.",
+    "options": [
+      "Perform diagnostics",
+      "Provide information",
+      "Translating conversations",
+      "Answering FAQs",
+      "Translating FAQs"
+    ],
+    "answer": [0, 1, 3],
+    "explanation": "Virtual Agent automates diagnostics, information delivery, and FAQ responses.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 169,
+    "question": "Link unfurling enables previews of which three kinds of URLs in virtual agent conversations?",
+    "options": [
+      "Tasks",
+      "Texts",
+      "Work notes",
+      "Videos",
+      "Images",
+      "Email notifications"
+    ],
+    "answer": [0, 3, 4],
+    "explanation": "Link unfurling supports previews for tasks, videos, and images.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 170,
+    "question": "Name three purposes of the Virtual Agent is to help users?",
+    "options": [
+      "Perform common work tasks",
+      "Update financial records",
+      "Obtain information",
+      "Make decisions"
+    ],
+    "answer": [0, 2, 3],
+    "explanation": "Virtual Agent helps users perform tasks, obtain information, and make decisions.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 171,
+    "question": "Which conversational interface allows you to preview and modify a catalog item in catalog builder?",
+    "options": [
+      "Catalog annotator",
+      "Service Portal Connect Chat",
+      "Virtual Agent",
+      "Native Connect Chat"
+    ],
+    "answer": 2,
+    "explanation": "Virtual Agent integrates with Catalog Builder for conversational catalog experiences.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 172,
+    "question": "Virtual Agent capabilities include which three of the following?",
+    "options": [
+      "Translating Languages",
+      "Querying or updating records",
+      "Gathering data such as attachments",
+      "Performing Elevated role functions",
+      "Resolving multi-step problems"
+    ],
+    "answer": [1, 2, 4],
+    "explanation": "Virtual Agent can query records, gather attachments, and resolve multi-step problems.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 173,
+    "question": "Which three from the list below does Virtual Agent offer a web-based interface for?",
+    "options": [
+      "BlackBerry",
+      "Service Portal",
+      "iOS",
+      "Android"
+    ],
+    "answer": [1, 2, 3],
+    "explanation": "Virtual Agent is supported on Service Portal, iOS, and Android.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 174,
+    "question": "How can you deactivate link unfurling feature in Virtual Agent conversations?",
+    "options": [
+      "Update system property cs.re_enable_link_unfurling to true",
+      "Deactivate UI scripts",
+      "Deactivate Business Rules",
+      "Update system property com.glide.cs.enable_link_unfurling to false",
+      "Deactivate Client Scripts",
+      "Update system property com.glide.cs.disable_link_unfurling to true"
+    ],
+    "answer": 3,
+    "explanation": "Setting com.glide.cs.enable_link_unfurling to false disables link unfurling.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 175,
+    "question": "Which three third-party messaging apps are supported by Virtual Agents?",
+    "options": [
+      "Workplace",
+      "Microsoft Teams",
+      "Slack",
+      "Google Hangouts"
+    ],
+    "answer": [0, 1, 2],
+    "explanation": "Virtual Agent integrates with Workplace, Microsoft Teams, and Slack.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 176,
+    "question": "What generates a content-rich preview when a supported link is shared in a conversation?",
+    "options": [
+      "Link sharing",
+      "Link unfurling",
+      "Web client unfurling",
+      "Channel unfurling",
+      "Link furling"
+    ],
+    "answer": 1,
+    "explanation": "Link unfurling creates previews for supported URLs in conversations.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 177,
+    "question": "Each update set is stored in the _______ table?",
+    "options": [
+      "update_set",
+      "Incident",
+      "sys_update_xml",
+      "sys_update_set"
+    ],
+    "answer": 3,
+    "explanation": "Update Sets are stored in the sys_update_set table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 178,
+    "question": "Which two of the following are not captured in an update set?",
+    "options": [
+      "Homepages",
+      "Access Control Rules",
+      "Business Rules",
+      "Data Records"
+    ],
+    "answer": [0, 3],
+    "explanation": "Homepages and data records are not captured in update sets by default.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 179,
+    "question": "Navigate here to create an update set:",
+    "options": [
+      "All > System Definition > Local Update Sets",
+      "All > System Security > Local Update Sets",
+      "All > System Properties > Local Update Sets",
+      "All > System Update Sets > Local Update Sets"
+    ],
+    "answer": 3,
+    "explanation": "Local Update Sets are created under System Update Sets.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 180,
+    "question": "To retrieve an update set from a remote instance, navigate to:",
+    "options": [
+      "All > System Update Sets > Retrieved Sources",
+      "All > System Update Sets > Committed Sources",
+      "All > System Definition > Update Sources",
+      "All > System Update Sets > Update Sources",
+      "All > Update Sets > Update Sources"
+    ],
+    "answer": 3,
+    "explanation": "Update Sources are configured under System Update Sets > Update Sources.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 181,
+    "question": "Select a true statement regarding Update Sets.",
+    "options": [
+      "CMDB records are captured in Update Sets",
+      "Do not move the default update set between instances",
+      "Homepages are captured in Update Sets",
+      "Data Records are captured in Update Sets"
+    ],
+    "answer": 1,
+    "explanation": "Best practice is to avoid moving the Default Update Set between instances.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 182,
+    "question": "What is an update set?",
+    "options": [
+      "A server-side script",
+      "Group of one or more changes that can be moved from one instance to another all together",
+      "A series of CMDB tables",
+      "A security method restricting access"
+    ],
+    "answer": 1,
+    "explanation": "An Update Set is a collection of configuration changes moved between instances.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 183,
+    "question": "What happens to changes on the same object in multiple update sets when update sets are merged?",
+    "options": [
+      "The most recent change to the object will be saved in the merged update set",
+      "Multiple versions are stored",
+      "All update sets are removed automatically"
+    ],
+    "answer": 0,
+    "explanation": "The latest version of the object is retained in the merged update set.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 184,
+    "question": "Navigate here to upload an update set:",
+    "options": [
+      "All > Update Sets > Retrieved Update Sets",
+      "All > System Definition > Retrieved Update Sets",
+      "All > System Security > Retrieved Update Sets",
+      "All > System Update Sets > Retrieved Update Sets"
+    ],
+    "answer": 3,
+    "explanation": "Retrieved Update Sets module is used to upload update set XML files.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 185,
+    "question": "ServiceNow recommends limiting Update Sets to a maximum of _____ records.",
+    "options": [
+      "1000",
+      "100",
+      "300",
+      "500"
+    ],
+    "answer": 3,
+    "explanation": "ServiceNow recommends keeping update sets below 500 records to reduce conflicts.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 186,
+    "question": "What is a group of one or more changes that can be moved from one instance to another?",
+    "options": [
+      "Change Collection",
+      "Update Set",
+      "Business Rules",
+      "Configuration Items"
+    ],
+    "answer": 1,
+    "explanation": "An Update Set groups changes for migration between instances.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 187,
+    "question": "Name three types of records not captured in an update set by default.",
+    "options": [
+      "Data records",
+      "Dashboards",
+      "Business Rules",
+      "Access Control rules",
+      "Homepages"
+    ],
+    "answer": [0, 1, 4],
+    "explanation": "Data records, dashboards, and homepages are not included by default.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 188,
+    "question": "Which of the following is correct regarding new groups, new CIs, and new users?",
+    "options": [
+      "No one can create them",
+      "They can be created by end users",
+      "They are not captured in update sets"
+    ],
+    "answer": 2,
+    "explanation": "Groups, CIs, and users are data records and are not captured in update sets.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 189,
+    "question": "What are the steps for applying an update set to an instance? (Choose three.)",
+    "options": [
+      "Copy",
+      "Retrieve",
+      "Preview",
+      "Delete",
+      "Commit"
+    ],
+    "answer": [1, 2, 4],
+    "explanation": "The correct update set process is Retrieve, Preview, and Commit.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 190,
+    "question": "Where can you view a series of customizations?",
+    "options": [
+      "Update set",
+      "System Log",
+      "History",
+      "All of the above",
+      "None of the above"
+    ],
+    "answer": 0,
+    "explanation": "Update Sets contain collections of customizations.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 191,
+    "question": "Navigate here to retrieve an update set:",
+    "options": [
+      "All > Update Sets > Retrieved Update Sets",
+      "All > System Update Sets > Retrieved Update Sets",
+      "All > System Definition > Retrieved Update Sets",
+      "All > System Security > Retrieved Update Sets"
+    ],
+    "answer": 1,
+    "explanation": "Retrieved Update Sets module is used for retrieving update sets.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 192,
+    "question": "Navigate here to export an update set:",
+    "options": [
+      "All > System Update Sets > Local Update Sets",
+      "All > System Security > Local Update Sets",
+      "All > System Properties > Local Update Sets",
+      "All > System Update Sets > Update Sets > Export"
+    ],
+    "answer": 0,
+    "explanation": "Update Sets are exported from the Local Update Sets module.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 193,
+    "question": "Select four true statements about scope.",
+    "options": [
+      "Determines which application's resources are available to other applications",
+      "Determines which discovery resources are available",
+      "Protects applications by identifying and restricting access",
+      "Prevents naming conflicts and controls contextual development",
+      "Is assigned when application is created and cannot be changed",
+      "Is not assigned when created and can be changed"
+    ],
+    "answer": [0, 2, 3, 4],
+    "explanation": "Application scope controls access, prevents naming conflicts, and is assigned during creation.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 194,
+    "question": "Name the table where Update Sets write changes to?",
+    "options": [
+      "sys_db_object",
+      "sys_update_xml",
+      "glide.ui.per_page",
+      "sys_update"
+    ],
+    "answer": 1,
+    "explanation": "Update Set changes are stored in the sys_update_xml table.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 195,
+    "question": "You cannot revert update set versions.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Update set changes can be reverted in certain cases.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 196,
+    "question": "What is the state an update set must be in to transfer it to another instance?",
+    "options": [
+      "Preview",
+      "Complete",
+      "Ignore",
+      "In progress"
+    ],
+    "answer": 1,
+    "explanation": "An update set must be marked Complete before transfer.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 197,
+    "question": "Update sets cannot be merged.",
+    "options": [
+      "True",
+      "False"
+    ],
+    "answer": 1,
+    "explanation": "Update Sets can be merged in ServiceNow.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 198,
+    "question": "What is common between CIs, Users, Groups?",
+    "options": [
+      "They are stored in the same base table cmdb",
+      "Any changes to these are not captured in an update set",
+      "All changes are captured in an update set"
+    ],
+    "answer": 1,
+    "explanation": "CIs, Users, and Groups are data records and are not included in update sets by default.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 199,
+    "question": "To load data for an update set, navigate to:",
+    "options": [
+      "All > System Import > Load Data",
+      "All > System Import Sets > Load Data",
+      "All > System Definition > Load Data",
+      "All > System Import Sets > Import Data"
+    ],
+    "answer": 1,
+    "explanation": "Load Data is found under System Import Sets.",
+    "doc": "https://docs.servicenow.com/"
+  },
+  {
+    "id": 200,
+    "question": "What is the format of an exported Update Set?",
+    "options": [
+      "XML",
+      "CSV",
+      "HTML",
+      "TXT"
+    ],
+    "answer": 0,
+    "explanation": "Exported Update Sets are downloaded as XML files.",
+    "doc": "https://docs.servicenow.com/"
+  }
+]

@@ -1,0 +1,392 @@
+
+body{
+  margin:0;
+  font-family:Arial;
+  background:#0f172a;
+  color:white;
+}
+.app{
+  display:flex;
+  min-height:100vh;
+}
+
+/* Home Page Styles */
+.homePage{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  background:#0f172a;
+  padding:40px;
+}
+.homeContainer{
+  width:100%;
+  max-width:800px;
+}
+.homeHeader{
+  text-align:center;
+  margin-bottom:50px;
+}
+.homeHeader h1{
+  font-size:42px;
+  color:#60a5fa;
+  margin:0 0 10px 0;
+}
+.greeting{
+  color:#94a3b8;
+  font-size:18px;
+  margin:0;
+}
+.homeContent{
+  display:flex;
+  justify-content:center;
+  margin-bottom:40px;
+}
+.examCard{
+  background:#1e293b;
+  padding:40px;
+  border-radius:16px;
+  max-width:600px;
+  width:100%;
+  border:2px solid #334155;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+.examCard h2{
+  text-align:center;
+  color:#60a5fa;
+  font-size:32px;
+  margin-top:0;
+  margin-bottom:30px;
+}
+.examDetails{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-bottom:30px;
+}
+.detail{
+  text-align:center;
+  background:#0f172a;
+  padding:20px;
+  border-radius:10px;
+  border:1px solid #334155;
+}
+.detail .icon{
+  font-size:32px;
+  display:block;
+  margin-bottom:10px;
+}
+.detail p{
+  margin:0;
+  color:#cbd5e1;
+  font-weight:bold;
+}
+.examDescription{
+  color:#cbd5e1;
+  text-align:center;
+  line-height:1.6;
+  margin:20px 0;
+}
+.startExamBtn{
+  width:100%;
+  padding:15px 24px;
+  background:#16a34a;
+  color:white;
+  border:none;
+  border-radius:10px;
+  font-size:18px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+.startExamBtn:hover{
+  background:#15803d;
+  box-shadow:0 5px 15px rgba(22, 163, 74, 0.3);
+}
+
+.sidebar{
+  width:320px;
+  background:#111827;
+  padding:20px;
+  border-right:1px solid #334155;
+  display:flex;
+  flex-direction:column;
+  height:100vh;
+}
+.marksDisplay{
+  background:#1e293b;
+  padding:15px;
+  border-radius:8px;
+  margin-bottom:20px;
+  text-align:center;
+}
+.marksDisplay p{
+  margin:0;
+  font-size:16px;
+}
+.marksValue{
+  font-weight:bold;
+  color:#16a34a;
+  font-size:18px;
+}
+.numbers{
+  display:grid;
+  grid-template-columns:repeat(5,1fr);
+  gap:10px;
+}
+.numbers{
+  overflow:auto;
+  flex:1;
+  padding-right:6px;
+}
+.numbers button{
+  background:#1e293b;
+  border:none;
+  color:white;
+  padding:10px;
+  border-radius:8px;
+  cursor:pointer;
+}
+.numbers button:hover{
+  background:#334155;
+}
+.numbers .active{
+  background:#2563eb;
+  border:2px solid #60a5fa;
+}
+.numbers button.correct{
+  background:#16a34a;
+}
+.numbers button.wrong{
+  background:#dc2626;
+}
+.main{
+  flex:1;
+  padding:40px;
+  display:flex;
+  flex-direction:column;
+  height:100vh;
+}
+.questionArea{
+  flex:1;
+  padding-right:8px;
+}
+.header{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+.headerRight{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+.submitExamBtn{
+  background:#dc2626;
+  color:white;
+  border:none;
+  padding:8px 12px;
+  border-radius:8px;
+  cursor:pointer;
+  font-weight:bold;
+}
+.submitExamBtn:hover{
+  background:#b91c1c;
+}
+.question{
+  background:#1e293b;
+  padding:25px;
+  border-radius:18px;
+  margin:20px 0;
+  line-height:1.8;
+}
+.options{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+.options button{
+  background:#1e293b;
+  color:white;
+  border:none;
+  padding:18px;
+  border-radius:12px;
+  text-align:left;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+.options button:hover:not(:disabled){
+  background:#334155;
+}
+.options button:disabled{
+  cursor:not-allowed;
+}
+.selected{
+  border:2px solid #3b82f6 !important;
+  background:#1e3a8a !important;
+}
+.correct{
+  background:#16a34a !important;
+}
+.wrong{
+  background:#dc2626 !important;
+}
+.actions{
+  margin-top:20px;
+}
+.actions button{
+  background:#2563eb;
+  border:none;
+  color:white;
+  padding:12px 24px;
+  border-radius:10px;
+  cursor:pointer;
+  font-size:16px;
+  transition:all 0.3s ease;
+}
+.actions button:hover:not(:disabled){
+  background:#1d4ed8;
+}
+.actions button:disabled{
+  opacity:0.5;
+  cursor:not-allowed;
+}
+.answerBox{
+  margin-top:30px;
+  background:#1e293b;
+  padding:25px;
+  border-radius:16px;
+  border-left:4px solid #16a34a;
+}
+.answerBox h3{
+  margin-top:0;
+  margin-bottom:15px;
+  color:#16a34a;
+}
+.correctAnswerBox{
+  background:#0f172a;
+  padding:15px;
+  border-radius:10px;
+  margin:15px 0;
+  border:1px solid #16a34a;
+}
+.correctAnswerBox p{
+  margin:5px 0;
+  color:#86efac;
+}
+.multipleAnswers{
+  margin-top:10px;
+  color:#fbbf24;
+}
+.answerBox a{
+  display:inline-block;
+  margin-top:15px;
+  padding:10px 16px;
+  background:#2563eb;
+  color:white;
+  text-decoration:none;
+  border-radius:8px;
+  transition:all 0.3s ease;
+}
+.answerBox a:hover{
+  background:#1d4ed8;
+}
+
+/* Results Screen Styles */
+.resultsScreen{
+  width:100%;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  min-height:100vh;
+  background:#0f172a;
+  padding:40px;
+}
+.resultsScreen h1{
+  font-size:48px;
+  margin-bottom:40px;
+  color:#60a5fa;
+}
+.resultsBox{
+  background:#1e293b;
+  padding:40px;
+  border-radius:16px;
+  max-width:600px;
+  width:100%;
+  box-shadow:0 10px 30px rgba(0,0,0,0.3);
+}
+.resultsBox h2{
+  margin-top:0;
+  margin-bottom:30px;
+  text-align:center;
+  color:#60a5fa;
+  font-size:32px;
+}
+.scoreDisplay{
+  background:#0f172a;
+  padding:25px;
+  border-radius:12px;
+  margin-bottom:25px;
+  text-align:center;
+  border:2px solid #334155;
+}
+.score{
+  font-size:24px;
+  margin:10px 0;
+  color:#e0e7ff;
+}
+.scoreValue{
+  font-size:36px;
+  font-weight:bold;
+  color:#16a34a;
+}
+.percentage{
+  font-size:18px;
+  margin:10px 0;
+  color:#cbd5e1;
+}
+.percentageValue{
+  font-size:28px;
+  font-weight:bold;
+  color:#60a5fa;
+}
+.resultsSummary{
+  text-align:center;
+  margin-bottom:30px;
+}
+.resultsSummary p{
+  font-size:18px;
+  margin:0;
+  padding:15px;
+  border-radius:10px;
+}
+.resultsSummary .pass{
+  background:#16a34a;
+  color:white;
+}
+.resultsSummary .average{
+  background:#f59e0b;
+  color:white;
+}
+.resultsSummary .fail{
+  background:#dc2626;
+  color:white;
+}
+.restartBtn{
+  width:100%;
+  padding:15px 24px;
+  background:#2563eb;
+  color:white;
+  border:none;
+  border-radius:10px;
+  font-size:16px;
+  font-weight:bold;
+  cursor:pointer;
+  transition:all 0.3s ease;
+}
+.restartBtn:hover{
+  background:#1d4ed8;
+}
