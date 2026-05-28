@@ -5,11 +5,16 @@ import questions from "./questions.json";
 export default function Exam() {
   const navigate = useNavigate();
   const [current, setCurrent] = useState(0);
-  const [selected, setSelected] = useState(null);
+  const [selected, setSelected] = useState(() =>
+    Array.isArray(questions[0].answer) ? [] : null
+  );
   const [submitted, setSubmitted] = useState(false);
   const [marks, setMarks] = useState(0);
   const [examEnded, setExamEnded] = useState(false);
   const [answers, setAnswers] = useState({});
+
+  const getEmptySelected = (question) =>
+    Array.isArray(question.answer) ? [] : null;
 
   // Load exam state from localStorage on component mount
   useEffect(() => {
@@ -53,11 +58,12 @@ export default function Exam() {
   }, [examEnded]);
 
   const q = questions[current];
+  const isMultiAnswer = Array.isArray(q.answer);
 
   const next = () => {
     if (current < questions.length - 1) {
       setCurrent(current + 1);
-      setSelected(null);
+      setSelected(getEmptySelected(questions[current + 1]));
       setSubmitted(false);
     } else {
       setExamEnded(true);
@@ -66,22 +72,30 @@ export default function Exam() {
 
   const handleSubmit = () => {
     setSubmitted(true);
+
+    const selectedValue = Array.isArray(q.answer)
+      ? Array.isArray(selected)
+        ? selected
+        : []
+      : selected;
+
     const isCorrect = Array.isArray(q.answer)
-      ? JSON.stringify(selected) === JSON.stringify(q.answer)
-      : selected === q.answer;
+      ? JSON.stringify([...selectedValue].sort((a, b) => a - b)) ===
+        JSON.stringify([...q.answer].sort((a, b) => a - b))
+      : selectedValue === q.answer;
 
     if (isCorrect) {
       setMarks(marks + 1);
     }
     setAnswers({
       ...answers,
-      [current]: { selected, isCorrect }
+      [current]: { selected: selectedValue, isCorrect }
     });
   };
 
   const handleBackToHome = () => {
     setCurrent(0);
-    setSelected(null);
+    setSelected(getEmptySelected(questions[0]));
     setSubmitted(false);
     setMarks(0);
     setExamEnded(false);
@@ -93,7 +107,7 @@ export default function Exam() {
   const submitExam = () => {
     if (examEnded) return;
     // auto-submit current question if user selected but didn't submit
-    if (!submitted && selected !== null) {
+    if (!submitted && (isMultiAnswer ? selected.length > 0 : selected !== null)) {
       handleSubmit();
     }
     setExamEnded(true);
@@ -115,7 +129,7 @@ export default function Exam() {
                 className={current === index ? "active" : answers[index] ? (answers[index].isCorrect ? "correct" : "wrong") : ""}
                 onClick={() => {
                   setCurrent(index);
-                  setSelected(null);
+                  setSelected(getEmptySelected(questions[index]));
                   setSubmitted(false);
                 }}
               >
@@ -137,29 +151,51 @@ export default function Exam() {
           <div className="questionArea">
             <div className="question">
               {q.question}
+              {isMultiAnswer && <p className="hint">Select all that apply.</p>}
             </div>
 
             <div className="options">
-              {q.options.map((opt, index) => (
-                <button
-                  key={index}
-                  disabled={submitted}
-                  className={
-                    submitted
-                      ? index === q.answer || (Array.isArray(q.answer) && q.answer.includes(index))
-                        ? "correct"
-                        : selected === index
-                          ? "wrong"
+              {q.options.map((opt, index) => {
+                const selectedIndexes = Array.isArray(selected) ? selected : [selected];
+                return (
+                  <button
+                    key={index}
+                    disabled={submitted}
+                    className={
+                      submitted
+                        ? Array.isArray(q.answer)
+                          ? q.answer.includes(index)
+                            ? "correct"
+                            : selectedIndexes.includes(index)
+                              ? "wrong"
+                              : ""
+                          : index === q.answer
+                            ? "correct"
+                            : selectedIndexes.includes(index)
+                              ? "wrong"
+                              : ""
+                        : selectedIndexes.includes(index)
+                          ? "selected"
                           : ""
-                      : selected === index
-                        ? "selected"
-                        : ""
-                  }
-                  onClick={() => setSelected(index)}
-                >
-                  <b>{String.fromCharCode(65 + index)}.</b> {opt}
-                </button>
-              ))}
+                    }
+                    onClick={() => {
+                      if (Array.isArray(q.answer)) {
+                        setSelected((prev) => {
+                          const prevArray = Array.isArray(prev) ? prev : [];
+                          if (prevArray.includes(index)) {
+                            return prevArray.filter((i) => i !== index);
+                          }
+                          return [...prevArray, index].sort((a, b) => a - b);
+                        });
+                      } else {
+                        setSelected(index);
+                      }
+                    }}
+                  >
+                    <b>{String.fromCharCode(65 + index)}.</b> {opt}
+                  </button>
+                );
+              })}
             </div>
 
             {submitted && (
@@ -175,12 +211,12 @@ export default function Exam() {
                 </h3>
 
                 <div className="correctAnswerBox">
-                  <p><strong>Correct Answer:</strong> {String.fromCharCode(65 + (Array.isArray(q.answer) ? q.answer[0] : q.answer))}. {q.options[Array.isArray(q.answer) ? q.answer[0] : q.answer]}</p>
-                  {Array.isArray(q.answer) && q.answer.length > 1 && (
-                    <p className="multipleAnswers">
-                      <strong>Multiple Correct Answers:</strong> {q.answer.map(idx => `${String.fromCharCode(65 + idx)}`).join(", ")}
-                    </p>
-                  )}
+                  <p>
+                    <strong>Correct Answer:</strong>{" "}
+                    {isMultiAnswer
+                      ? q.answer.map((idx) => `${String.fromCharCode(65 + idx)}. ${q.options[idx]}`).join(" / ")
+                      : `${String.fromCharCode(65 + q.answer)}. ${q.options[q.answer]}`}
+                  </p>
                 </div>
 
                 <p><strong>Explanation:</strong></p>
@@ -196,7 +232,7 @@ export default function Exam() {
           <div className="actions">
             {!submitted ? (
               <button
-                disabled={selected === null}
+                disabled={isMultiAnswer ? selected.length === 0 : selected === null}
                 onClick={handleSubmit}
               >
                 Submit
